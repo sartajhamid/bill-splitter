@@ -1,0 +1,98 @@
+.outer {
+  width: 1240px;
+  height: 1112px;
+  background-color: beige;
+  margin: 0;
+  padding-top: 50px; 
+}
+
+.heading {
+  width: 1100px;
+  height: 62px;
+  margin: 0 auto; 
+  border: 2px solid ;
+  color: gray;
+  text-align: center;
+}
+
+
+.hero{
+  width: 1105px;
+  height: 509px;
+  background-color: aliceblue;
+  border-radius: 15px;
+  margin-left: 65px;
+  margin-top: 30px;
+}
+.buttons{
+  background-color:blueviolet;
+  height: 56px;
+  width: 100px;
+  padding: 7px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.customInput{
+  height: 40px;
+  width: 100px;
+  padding: 7px;
+  border: none;
+  font-size: large;
+  border-radius: 10px;
+}
+.buttonDiv{
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-left: 30px;
+}
+.bill{
+  color: gray;
+  font-size: x-large;
+  padding: 10px;
+}
+.inputBox{
+  padding: 5px;
+  padding-left: 15px;
+  height: 40px;
+  width: 150px;
+  border-radius: 10px;
+  color: white;
+  font-size: x-large;
+  background-color: grey;
+  color: white;
+}
+.InputSection{
+  padding: 20px;
+
+}
+.billLabel{
+  color: grey;
+  font-size: x-large;
+  margin-left: 30px;
+}
+.outputSection{
+  border-radius: 10px;
+  padding: 50px;
+  height:300px ;
+  width: 509px;
+  font-size: large;
+  margin-top: 40px;
+  margin-right: 40px;
+  background-color: blueviolet;
+}
+.finalBill{
+  color: white;
+  font-size: large;
+}
+.resetBtn{
+  height: 56px;
+  width: 300px;
+  padding: 7px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-left: 10px;
+}
